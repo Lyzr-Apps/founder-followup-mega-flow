@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Scanner Agent",
+  "agent_id": "6980c161d36f070193f6225d",
+  "test_message": "Find all sent emails from the past 14 days that haven't received a reply",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-02T15:26:47.989235",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "pending_threads": [],
+      "total_scanned": 0,
+      "total_pending": 0
+    },
+    "metadata": {
+      "agent_name": "Email Scanner Agent",
+      "timestamp": "2024-06-15T09:28:14Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"pending_threads\": [],\n    \"total_scanned\": 0,\n    \"total_pending\": 0\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Scanner Agent\",\n    \"timestamp\": \"2024-06-15T09:28:14Z\"\n  }\n}"
+}

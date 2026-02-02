@@ -1,0 +1,48 @@
+{
+  "agent_name": "Email Scanner Agent",
+  "agent_id": "6980c161d36f070193f6225d",
+  "agent_purpose": "parser",
+  "description": "Returns list of email threads pending follow-up (no response after 7+ days)",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "pending_threads": [
+        "any"
+      ],
+      "total_scanned": "number",
+      "total_pending": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "pending_threads": [],
+      "total_scanned": 0,
+      "total_pending": 0
+    },
+    "metadata": {
+      "agent_name": "Email Scanner Agent",
+      "timestamp": "2024-06-15T09:28:14Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-02T15:26:47.989707",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "pending_threads": [],
+      "total_scanned": 0,
+      "total_pending": 0
+    },
+    "metadata": {
+      "agent_name": "Email Scanner Agent",
+      "timestamp": "2024-06-15T09:28:14Z"
+    }
+  },
+  "test_passed": true
+}

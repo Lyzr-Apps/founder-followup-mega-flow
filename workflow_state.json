@@ -1,0 +1,40 @@
+{
+  "app_name": "Founder Follow-Up Automation",
+  "workflow_created": true,
+  "agents_created": true,
+  "total_agents": 5,
+  "manager_agent": {
+    "agent_id": "6980c1b2066158e77fdea9a4",
+    "name": "Follow-up Coordinator",
+    "type": "manager"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "6980c161d36f070193f6225d",
+      "name": "Email Scanner Agent",
+      "type": "sub-agent"
+    },
+    {
+      "agent_id": "6980c178066158e77fdea985",
+      "name": "Context Analyzer Agent",
+      "type": "sub-agent"
+    },
+    {
+      "agent_id": "6980c195066158e77fdea994",
+      "name": "Email Drafter Agent",
+      "type": "sub-agent"
+    }
+  ],
+  "independent_agents": [
+    {
+      "agent_id": "6980c1d5d36f070193f622a0",
+      "name": "Email Sender Agent",
+      "type": "independent"
+    }
+  ],
+  "response_schemas_saved": true,
+  "all_schemas_tested": true,
+  "ready_for_ui_generation": true,
+  "next_step": "UI Generation",
+  "status": "complete"
+}

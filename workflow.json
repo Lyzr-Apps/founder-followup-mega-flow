@@ -1,0 +1,188 @@
+{
+  "workflow_name": "Founder Follow-Up Automation",
+  "workflow_description": "Orchestrates email scanning, context analysis, and draft generation for founder follow-ups",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Trigger",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 300 }
+    },
+    {
+      "id": "followup_coordinator",
+      "type": "Agent",
+      "label": "Follow-up Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6980c1b2066158e77fdea9a4",
+      "agent_type": "manager",
+      "position": { "x": 350, "y": 300 }
+    },
+    {
+      "id": "email_scanner",
+      "type": "Agent",
+      "label": "Email Scanner Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6980c161d36f070193f6225d",
+      "agent_type": "sub-agent",
+      "position": { "x": 350, "y": 500 }
+    },
+    {
+      "id": "context_analyzer",
+      "type": "Agent",
+      "label": "Context Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6980c178066158e77fdea985",
+      "agent_type": "sub-agent",
+      "position": { "x": 550, "y": 500 }
+    },
+    {
+      "id": "email_drafter",
+      "type": "Agent",
+      "label": "Email Drafter Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6980c195066158e77fdea994",
+      "agent_type": "sub-agent",
+      "position": { "x": 750, "y": 500 }
+    },
+    {
+      "id": "email_sender",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6980c1d5d36f070193f622a0",
+      "agent_type": "independent",
+      "position": { "x": 650, "y": 300 }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Follow-up Queue",
+      "nodeCategory": "end",
+      "position": { "x": 900, "y": 400 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "followup_coordinator"
+    },
+    {
+      "source": "followup_coordinator",
+      "target": "email_scanner"
+    },
+    {
+      "source": "followup_coordinator",
+      "target": "context_analyzer"
+    },
+    {
+      "source": "followup_coordinator",
+      "target": "email_drafter"
+    },
+    {
+      "source": "followup_coordinator",
+      "target": "email_sender"
+    },
+    {
+      "source": "email_scanner",
+      "target": "output_node"
+    },
+    {
+      "source": "context_analyzer",
+      "target": "output_node"
+    },
+    {
+      "source": "email_drafter",
+      "target": "output_node"
+    },
+    {
+      "source": "email_sender",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6980c1b2066158e77fdea9a4",
+      "name": "Follow-up Coordinator",
+      "type": "manager",
+      "role": "Workflow Orchestrator",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6980c161d36f070193f6225d",
+        "6980c178066158e77fdea985",
+        "6980c195066158e77fdea994"
+      ]
+    },
+    {
+      "agent_id": "6980c161d36f070193f6225d",
+      "name": "Email Scanner Agent",
+      "type": "sub-agent",
+      "role": "Email Thread Monitor",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["GMAIL_FETCH_EMAILS"]
+    },
+    {
+      "agent_id": "6980c178066158e77fdea985",
+      "name": "Context Analyzer Agent",
+      "type": "sub-agent",
+      "role": "Email Context Analyst",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": []
+    },
+    {
+      "agent_id": "6980c195066158e77fdea994",
+      "name": "Email Drafter Agent",
+      "type": "sub-agent",
+      "role": "Follow-up Email Writer",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "tools": []
+    },
+    {
+      "agent_id": "6980c1d5d36f070193f622a0",
+      "name": "Email Sender Agent",
+      "type": "independent",
+      "role": "Email Delivery Specialist",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["GMAIL_REPLY_TO_THREAD"]
+    }
+  ],
+  "response_schemas": [
+    {
+      "agent_name": "Follow-up Coordinator",
+      "schema_file": "response_schemas/follow_up_coordinator_response.json"
+    },
+    {
+      "agent_name": "Email Scanner Agent",
+      "schema_file": "response_schemas/email_scanner_agent_response.json"
+    },
+    {
+      "agent_name": "Context Analyzer Agent",
+      "schema_file": "response_schemas/context_analyzer_agent_response.json"
+    },
+    {
+      "agent_name": "Email Drafter Agent",
+      "schema_file": "response_schemas/email_drafter_agent_response.json"
+    },
+    {
+      "agent_name": "Email Sender Agent",
+      "schema_file": "response_schemas/email_sender_agent_response.json"
+    }
+  ],
+  "created_at": "2026-02-02T00:00:00Z",
+  "updated_at": "2026-02-02T00:00:00Z"
+}

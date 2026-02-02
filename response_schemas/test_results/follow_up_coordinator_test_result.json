@@ -1,0 +1,23 @@
+{
+  "agent_name": "Follow-up Coordinator",
+  "agent_id": "6980c1b2066158e77fdea9a4",
+  "test_message": "Scan my Gmail for founders who haven't replied in the last 7 days and create follow-up drafts for each one",
+  "expected_purpose": "manager",
+  "timestamp": "2026-02-02T15:26:44.505765",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "follow_up_queue": [],
+      "total_pending": 0,
+      "high_priority_count": 0,
+      "workflow_summary": "No pending threads addressed to founders were found in your Gmail outbox that are older than 7 days without a reply. No follow-up drafts were generated."
+    },
+    "metadata": {
+      "agent_name": "Follow-up Coordinator",
+      "timestamp": "2024-06-20T18:29:10Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"follow_up_queue\": [],\n    \"total_pending\": 0,\n    \"high_priority_count\": 0,\n    \"workflow_summary\": \"No pending threads addressed to founders were found in your Gmail outbox that are older than 7 days without a reply. No follow-up drafts were generated.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Follow-up Coordinator\",\n    \"timestamp\": \"2024-06-20T18:29:10Z\"\n  }\n}"
+}

@@ -1,0 +1,51 @@
+{
+  "agent_name": "Follow-up Coordinator",
+  "agent_id": "6980c1b2066158e77fdea9a4",
+  "agent_purpose": "manager",
+  "description": "Orchestrates workflow and returns aggregated follow-up queue with drafts",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "follow_up_queue": [
+        "any"
+      ],
+      "total_pending": "number",
+      "high_priority_count": "number",
+      "workflow_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "follow_up_queue": [],
+      "total_pending": 0,
+      "high_priority_count": 0,
+      "workflow_summary": "No pending threads addressed to founders were found in your Gmail outbox that are older than 7 days without a reply. No follow-up drafts were generated."
+    },
+    "metadata": {
+      "agent_name": "Follow-up Coordinator",
+      "timestamp": "2024-06-20T18:29:10Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-02T15:26:44.506561",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "follow_up_queue": [],
+      "total_pending": 0,
+      "high_priority_count": 0,
+      "workflow_summary": "No pending threads addressed to founders were found in your Gmail outbox that are older than 7 days without a reply. No follow-up drafts were generated."
+    },
+    "metadata": {
+      "agent_name": "Follow-up Coordinator",
+      "timestamp": "2024-06-20T18:29:10Z"
+    }
+  },
+  "test_passed": true
+}

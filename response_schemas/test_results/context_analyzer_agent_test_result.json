@@ -1,0 +1,28 @@
+{
+  "agent_name": "Context Analyzer Agent",
+  "agent_id": "6980c178066158e77fdea985",
+  "test_message": "Analyze this email thread: 'Hi John, I wanted to follow up on our conversation about Series A funding. Would you have time for a quick 30-min call next week to discuss the metrics you mentioned? Looking forward to hearing from you.' - Determine the ask type and key details",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-02T15:26:50.555899",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "thread_id": "thread_001",
+      "ask_type": "meeting",
+      "ask_details": "Request for a 30-minute call next week to discuss Series A funding metrics.",
+      "urgency": "medium",
+      "key_points": [
+        "Follow-up on Series A funding conversation",
+        "Requested a 30-minute call to discuss metrics"
+      ],
+      "original_email_snippet": "Would you have time for a quick 30-min call next week to discuss the metrics you mentioned?"
+    },
+    "metadata": {
+      "agent_name": "Context Analyzer Agent",
+      "timestamp": "2024-06-11T15:02:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"thread_id\": \"thread_001\",\n    \"ask_type\": \"meeting\",\n    \"ask_details\": \"Request for a 30-minute call next week to discuss Series A funding metrics.\",\n    \"urgency\": \"medium\",\n    \"key_points\": [\n      \"Follow-up on Series A funding conversation\",\n      \"Requested a 30-minute call to discuss metrics\"\n    ],\n    \"original_email_snippet\": \"Would you have time for a quick 30-min call next week to discuss the metrics you mentioned?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Context Analyzer Agent\",\n    \"timestamp\": \"2024-06-11T15:02:00Z\"\n  }\n}"
+}

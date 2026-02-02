@@ -1,0 +1,58 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6980c1d5d36f070193f622a0",
+  "agent_purpose": "assistant",
+  "description": "Sends approved follow-up emails via Gmail with proper threading",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "thread_id": "string",
+      "recipient": "string",
+      "subject": "string",
+      "sent_at": "string",
+      "delivery_status": "string",
+      "message_id": "string",
+      "error_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "thread_id": "12345",
+      "recipient": "Sarah",
+      "subject": "",
+      "sent_at": "",
+      "delivery_status": "failed",
+      "message_id": "",
+      "error_message": "GMAIL_REPLY_TO_THREAD tool is currently unavailable. Unable to send your follow-up email at this time."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2024-06-13T13:39:26.000Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-02T15:26:58.604884",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "thread_id": "12345",
+      "recipient": "Sarah",
+      "subject": "",
+      "sent_at": "",
+      "delivery_status": "failed",
+      "message_id": "",
+      "error_message": "GMAIL_REPLY_TO_THREAD tool is currently unavailable. Unable to send your follow-up email at this time."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2024-06-13T13:39:26.000Z"
+    }
+  },
+  "test_passed": true
+}

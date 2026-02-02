@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6980c1d5d36f070193f622a0",
+  "test_message": "Send this follow-up email to thread ID 12345: 'Hi Sarah, Just wanted to circle back on my previous email about scheduling a call. Are you still interested in discussing the investment opportunity? Let me know if next week works for you.'",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-02T15:26:58.602357",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "thread_id": "12345",
+      "recipient": "Sarah",
+      "subject": "",
+      "sent_at": "",
+      "delivery_status": "failed",
+      "message_id": "",
+      "error_message": "GMAIL_REPLY_TO_THREAD tool is currently unavailable. Unable to send your follow-up email at this time."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2024-06-13T13:39:26.000Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"thread_id\": \"12345\",\n    \"recipient\": \"Sarah\",\n    \"subject\": \"\",\n    \"sent_at\": \"\",\n    \"delivery_status\": \"failed\",\n    \"message_id\": \"\",\n    \"error_message\": \"GMAIL_REPLY_TO_THREAD tool is currently unavailable. Unable to send your follow-up email at this time.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Sender Agent\",\n    \"timestamp\": \"2024-06-13T13:39:26.000Z\"\n  }\n}"
+}

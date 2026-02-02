@@ -1,0 +1,52 @@
+{
+  "agent_name": "Email Drafter Agent",
+  "agent_id": "6980c195066158e77fdea994",
+  "agent_purpose": "assistant",
+  "description": "Generates professional follow-up email drafts tailored to the original ask",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "thread_id": "string",
+      "subject_line": "string",
+      "email_body": "string",
+      "tone_used": "string",
+      "ask_type": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "thread_id": "founder-meeting-followup-01",
+      "subject_line": "Re: Request for 30-min Call to Discuss Series A Metrics",
+      "email_body": "Hi [Name], I wanted to follow up regarding my previous email about scheduling a 30-minute call to discuss your Series A metrics. I believe this conversation could be valuable as you prepare for your next steps. Are you available sometime this week or next? Looking forward to your reply.",
+      "tone_used": "polite_firm",
+      "ask_type": "meeting"
+    },
+    "metadata": {
+      "agent_name": "Email Drafter Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-02T15:26:54.082850",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "thread_id": "founder-meeting-followup-01",
+      "subject_line": "Re: Request for 30-min Call to Discuss Series A Metrics",
+      "email_body": "Hi [Name], I wanted to follow up regarding my previous email about scheduling a 30-minute call to discuss your Series A metrics. I believe this conversation could be valuable as you prepare for your next steps. Are you available sometime this week or next? Looking forward to your reply.",
+      "tone_used": "polite_firm",
+      "ask_type": "meeting"
+    },
+    "metadata": {
+      "agent_name": "Email Drafter Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
